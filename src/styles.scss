@@ -1,0 +1,21 @@
+/* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  padding: 2rem;
+  font-size: 2rem;
+  color: #4a90d9;
+  letter-spacing: 1px;
+}

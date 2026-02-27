@@ -1,0 +1,6 @@
+<div class="form-container">
+  <h2>Agregar Producto</h2>
+  <input [(ngModel)]="name" placeholder="Nombre del producto" />
+  <input [(ngModel)]="price" type="number" placeholder="Precio" min="0" />
+  <button (click)="addProduct()">Agregar</button>
+</div>

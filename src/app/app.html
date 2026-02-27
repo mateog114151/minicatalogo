@@ -1,0 +1,11 @@
+<h1>🛍️ Mini Catálogo de Productos</h1>
+
+<div class="app-container">
+  <app-product-form (productCreated)="onProductCreated($event)">
+  </app-product-form>
+
+  <app-product-list
+    [products]="products"
+    (deleteProduct)="onDeleteProduct($event)">
+  </app-product-list>
+</div>
